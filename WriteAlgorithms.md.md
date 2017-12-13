@@ -72,11 +72,3 @@ When an online backup operation is triggered through the [JMX console](Monitorin
 
 This algorithm ensures that a _valid snapshot_ of the database is copied to the given backup directory. All transaction log flush operations will wait till step 2 is complete. To restore the database, you simply have to delete the contents of the database directory and overwrite it with the contents of the backup directory. 
 
-## Asynchronous commits (future)
-
-The first two algorithms (transaction commit and transaction buffer flush) can easily modified to support asynchronous commits for asynchronous server applications. Specifically, the commit method can return after step 6 in the transaction commit algorithm, and step 5 in the transaction buffer flush algorithm can invoke callbacks to the asynchronous application. If you are building an asynchronous server with Bitsy and would like to have this feature, please [create an issue](https://bitbucket.org/lambdazen/bitsy/issues). 
-
-**Note:** Asynchronous commits are currently not available in the [Blueprints API](https://github.com/tinkerpop/blueprints/wiki). However, the API supports the notion of a ThreadedTransactionalGraph which could implement a method such as commit(CallbackInterface). 
-
-[Jackson JSON processor]: http://jackson.codehaus.org/
-
