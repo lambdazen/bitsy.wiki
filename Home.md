@@ -71,7 +71,6 @@ The following Wiki pages go into a little more detail:
 * [Tuning Bitsy](TuningBitsy.md): Covers the different BitsyGraph settings and how they can be changed
 * [Monitoring and Management](MonitoringAndManagement.md): Covers JMX and SLF4J integration
 * [Backup and Restore](BackupAndRestore.md): Discusses offline/online backup and restore procedures
-* [Integrating with Rexster](IntegratingWithRexster.md): Discusses integration with Rexster
 * [Large Objects](LargeObjects.md): Handling large objects outside of Bitsy
 * [Fancy Indexes](FancyIndexes.md): Maintaining Lucene and Lucene-like indexes outside of Bitsy
 
