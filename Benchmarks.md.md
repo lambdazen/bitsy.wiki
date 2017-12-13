@@ -22,13 +22,13 @@ Bitsy is a fully in-memory database that caches the entire database in memory. I
 
 The following plot show the throughput of a test application that repeatedly traverses a portion of a Bitsy graph. The code for this test is available in BitsyGraphTest.XtestMultiThreadedPerformance(). 
 
-![ReadThroughput](https://bitbucket.org/lambdazen/bitsy/images/Bitsy15ReadThroughput-1.png)
+![ReadThroughput](https://bitbucket.org/lambdazen/bitsy/wiki/images/Bitsy15ReadThroughput-1.png)
 
 Bitsy 1.5 performs a lot better than Bitsy 1.0 due to [its (mostly) lock-free read algorithms](http://slideshare.net/lambdazen/bitsy15). The 1.0 version used locks that triggered thread-switching and dropped to ~400K operations/second once the number of threads exceeded the number of cores. Bitsy 1.5 achives read throughputs in excess of 10M operations/second when all the four cores are busy. The read performance is also comparable to Neo4J, which has a well-deserved reputation of performing fast graph traversals when the graph fits in memory. 
 
 The following plot shows the throughput of another test that has multiple threads traversing a bi-partite graph with 1000 vertices and out-degree 3. Again, both Bitsy and Neo4J are comparable and achieve
 
-![ReadThroughput2](https://bitbucket.org/lambdazen/bitsy/images/Bitsy15ReadThroughput-2.png)
+![ReadThroughput2](https://bitbucket.org/lambdazen/bitsy/wiki/images/Bitsy15ReadThroughput-2.png)
 
 Again, the results are very close showing that Bitsy can keep with with Neo4J's reading speeds. 
 
