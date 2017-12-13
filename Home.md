@@ -59,7 +59,7 @@ You can use the BitsyAutoReloadingGraph instead of BitsyGraph for a more permiss
 
 ## Deep dive
 
-[This presentation](http://www.slideshare.net/lambdazen/bitsy-graphdatabase) provides an overview of Bitsy's design principles and features. The improvements in version 1.5 are summarized [in this presentation](http://www.slideshare.net/lambdazen/bitsy15). 
+[This presentation](http://www.slideshare.net/lambdazen/bitsy-graphdatabase) provides an overview of Bitsy's original design principles and features. Improvements in version 1.5 are summarized [in this presentation](http://www.slideshare.net/lambdazen/bitsy15). Bitsy 3.x is now compatible with Tinkerpop v3. 
 
 The following Wiki pages go into a little more detail:
 
