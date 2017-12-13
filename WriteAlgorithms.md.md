@@ -2,7 +2,7 @@
 
 Bitsy is a durable in-memory database. The vertices and edges in the graph are maintained in various Java Map data structures. Changes made to the database are logged to files. These files are routinely compacted and re-organized to remove obsolete information. The rest of this section describes the various algorithms involved in writing transactions to files. The following illustration describes the various buffers and processes. 
 
-![Bitsy Write Algorithms](images/BitsyWriteAlgorithms.png)
+![Bitsy write algorithms](https://bitbucket.org/lambdazen/bitsy/wiki/images/BitsyWriteAlgorithms.png)
 
 ## Transaction commit algorithm
 
