@@ -89,7 +89,6 @@ The following Wiki pages go into a little more detail:
 * [Integrating with Rexster](IntegratingWithRexster.md): Discusses integration with Rexster
 * [Large Objects](LargeObjects.md): Handling large objects outside of Bitsy
 * [Fancy Indexes](FancyIndexes.md): Maintaining Lucene and Lucene-like indexes outside of Bitsy
-* [Roadmap](Roadmap.md): Lists planned releases
 
 ## Licensing
 
