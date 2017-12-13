@@ -8,7 +8,7 @@ These benchmarks are based on tests run on a low-end desktop PC ($600 HP Pavilio
 
 The plot below shows the throughput of a test application that repeatedly commits a small transaction (1 vertex + 1 edge) from multiple threads. The code for this test is available in BitsyGraphTest.XtestMultiThreadedPerformance(). 
 
-![WriteThroughput](https://bitbucket.org/lambdazen/bitsy/images/Bitsy15WriteThroughputWithNeo4J.png)
+![WriteThroughput](https://bitbucket.org/lambdazen/bitsy/wiki/images/Bitsy15WriteThroughputWithNeo4J.png)
 
 Bitsy's throughput increases as more threads are added till the system is able to perform 50K+ operations/second at ~750 concurrent threads. The performance is lower when the number of concurrent threads is small due to the _rotational latency_ of the disk that slows down the force() operation on the [file channel](http://docs.oracle.com/javase/7/docs/api/java/nio/channels/FileChannel.html).
 
