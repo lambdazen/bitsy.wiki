@@ -98,8 +98,7 @@ Bitsy is available under the [Apache 2.0 License](http://www.apache.org/licenses
 [Apache Tinkerpop]: http://tinkerpop.apache.org/
 [graph database]: http://en.wikipedia.org/wiki/Graph_database
 [ACID]: http://en.wikipedia.org/wiki/ACID
-[Downloads Page]: https://bitbucket.org/lambdazen/bitsy/downloads
-[OLTP]: http://en.wikipedia.org/wiki/Online_transaction_processing
-[Jackson JSON processor]: http://wiki.fasterxml.com/JacksonHome
+[OLTP]: https://en.wikipedia.org/wiki/Online_transaction_processing
+[Jackson JSON processor]: https://github.com/FasterXML/jackson
 
 
