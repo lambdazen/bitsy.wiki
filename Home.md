@@ -20,7 +20,7 @@ Bitsy is a small, fast, embeddable, durable in-memory [graph database] that impl
 
 #### Maven
 
-(Coming soon) You can add Bitsy and its dependencies to your project by adding this dependency: 
+You can add Bitsy and its dependencies to your project by adding this dependency: 
 
 ```
 <dependency>
