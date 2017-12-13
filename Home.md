@@ -26,23 +26,8 @@ Bitsy is a small, fast, embeddable, durable in-memory [graph database] that impl
 <dependency>
   <groupId>com.lambdazen.bitsy</groupId>
   <artifactId>bitsy</artifactId>
-  <version>3.0.0</version>
+  <version>3.0.1</version>
 </dependency>
-```
-
-#### Snapshots from Sonatype
-
-You can use 3.0.0-SNAPSHOT till 3.0.0 is released. 
-
-Snapshots are hosted in the Sonatype OSS Maven Repository at https://oss.sonatype.org/content/repositories/snapshots/com/lambdazen/bitsy/bitsy/. You can configure this repository by following [these instructions](http://maven.apache.org/guides/mini/guide-multiple-repositories.html). The pom.xml should typically have an additional section that looks like this:
-
-```
-<repositories>
-  <repository>
-    <id>sonatype-snapshots</id>
-    <url>https://oss.sonatype.org/content/repositories/snapshots</url>
-  </repository>
-</repositories>
 ```
 
 ### Using Bitsy
