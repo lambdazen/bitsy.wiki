@@ -26,7 +26,7 @@ You can add Bitsy and its dependencies to your project by adding this dependency
 <dependency>
   <groupId>com.lambdazen.bitsy</groupId>
   <artifactId>bitsy</artifactId>
-  <version>3.0.1</version>
+  <version>3.0.2</version>
 </dependency>
 ```
 
@@ -62,7 +62,7 @@ You can use the BitsyAutoReloadingGraph instead of BitsyGraph for a more permiss
 You can run Bitsy in embedded mode from your Gremlin Console as follows:  
 - Create a new `bitsy` folder under `<console-dir>/ext`
 - Download the following JARs into the `ext/bitsy` folder: 
-  - http://central.maven.org/maven2/com/lambdazen/bitsy/bitsy/3.0.1/bitsy-3.0.1.jar
+  - http://central.maven.org/maven2/com/lambdazen/bitsy/bitsy/3.0.2/bitsy-3.0.2.jar
   - http://central.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.9.2/jackson-core-2.9.2.jar
   - http://central.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.9.2/jackson-annotations-2.9.2.jar
   - http://central.maven.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.9.2/jackson-databind-2.9.2.jar
@@ -82,7 +82,7 @@ Now you can use `g` for Gremlin traversals and `graph` for graph modification op
 You can run Bitsy in the Gremlin Server as follows:  
 - Create a new `bitsy` folder under `<server-dir>/ext`
 - Download the following JARs into the `ext/bitsy` folder: 
-  - http://central.maven.org/maven2/com/lambdazen/bitsy/bitsy/3.0.1/bitsy-3.0.1.jar
+  - http://central.maven.org/maven2/com/lambdazen/bitsy/bitsy/3.0.2/bitsy-3.0.2.jar
   - http://central.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.9.2/jackson-core-2.9.2.jar
   - http://central.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.9.2/jackson-annotations-2.9.2.jar
   - http://central.maven.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.9.2/jackson-databind-2.9.2.jar
