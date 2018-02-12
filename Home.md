@@ -57,6 +57,50 @@ You can use the BitsyAutoReloadingGraph instead of BitsyGraph for a more permiss
 
 **Note**: The above example uses the simple constructor for BitsyGraph. Refer to [Tuning Bitsy](TuningBitsy.md) for other constructors, including a memory-only (non-durable) database constructor. 
 
+### Using Bitsy in Gremlin Console (embedded)
+
+You can run Bitsy in embedded mode from your Gremlin Console as follows:  
+- Create a new `bitsy` folder under `<console-dir>/ext`
+- Download the following JARs into the `ext/bitsy` folder: 
+  - http://central.maven.org/maven2/com/lambdazen/bitsy/bitsy/3.0.1/bitsy-3.0.1.jar
+  - http://central.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.9.2/jackson-core-2.9.2.jar
+  - http://central.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.9.2/jackson-annotations-2.9.2.jar
+  - http://central.maven.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.9.2/jackson-databind-2.9.2.jar
+  - http://central.maven.org/maven2/com/nesscomputing/components/ness-core/1.8.0/ness-core-1.8.0.jar
+- Launch the Gremlin Console and run these commands: 
+  ```
+  import java.nio.file.Paths
+  import com.lambdazen.bitsy.BitsyGraph
+  graph = new BitsyGraph(Paths.get("<database path>"))
+  g = graph.traversal()
+  ```
+
+Now you can use `g` for Gremlin traversals and `graph` for graph modification operations like `addVertex`. 
+
+### Using Bitsy in Gremlin Console with Gremlin server
+
+You can run Bitsy in the Gremlin Server as follows:  
+- Create a new `bitsy` folder under `<server-dir>/ext`
+- Download the following JARs into the `ext/bitsy` folder: 
+  - http://central.maven.org/maven2/com/lambdazen/bitsy/bitsy/3.0.1/bitsy-3.0.1.jar
+  - http://central.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.9.2/jackson-core-2.9.2.jar
+  - http://central.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.9.2/jackson-annotations-2.9.2.jar
+  - http://central.maven.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.9.2/jackson-databind-2.9.2.jar
+  - http://central.maven.org/maven2/com/nesscomputing/components/ness-core/1.8.0/ness-core-1.8.0.jar
+- Download the two Gremlin server configuration files from https://github.com/lambdazen/bitsy/tree/master/src/test/resources/gremlin-server to the `<server-dir>/conf` directory
+- Edit the `bitsy.properties` file to point the correct database path
+- Launch Gremlin server with server configuration:
+  ```
+  (Windows) bin\gremlin-server.bat conf\gremlin-server-bitsy.yaml
+  (Unix) bin/gremlin-server.sh conf/gremlin-server-bitsy.yaml
+  ```
+
+Now you can launch the Gremlin Console (no changes necessary) and run 
+```
+:remote connect tinkerpop.server conf/remote.yaml
+```
+to connect to the Gremlin server and execute commands on the `graph` and `g` objects. 
+
 ## Deep dive
 
 [This presentation](http://www.slideshare.net/lambdazen/bitsy-graphdatabase) provides an overview of Bitsy's original design principles and features. Improvements in version 1.5 are summarized [in this presentation](http://www.slideshare.net/lambdazen/bitsy15). Bitsy 3.x is now compatible with Tinkerpop v3. 
