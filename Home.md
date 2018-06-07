@@ -1,3 +1,5 @@
+![Bitsy Logo](https://www.lambdazen.com/bitsy/BitsyLogoXS.png)
+
 # Introduction
 
 Bitsy is a small, fast, embeddable, durable in-memory [graph database] that implements [Apache Tinkerpop]. 
