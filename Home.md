@@ -28,7 +28,7 @@ You can add Bitsy and its dependencies to your project by adding this dependency
 <dependency>
   <groupId>com.lambdazen.bitsy</groupId>
   <artifactId>bitsy</artifactId>
-  <version>3.2.2</version>
+  <version>3.3.1</version>
 </dependency>
 ```
 
