@@ -28,7 +28,7 @@ You can add Bitsy and its dependencies to your project by adding this dependency
 <dependency>
   <groupId>com.lambdazen.bitsy</groupId>
   <artifactId>bitsy</artifactId>
-  <version>3.5.1</version>
+  <version>3.6.2</version>
 </dependency>
 ```
 
@@ -64,10 +64,10 @@ You can use the BitsyAutoReloadingGraph instead of BitsyGraph for a more permiss
 You can run Bitsy in embedded mode from your Gremlin Console as follows:  
 - Create a new `bitsy` folder under `<console-dir>/ext`
 - Download the following JARs into the `ext/bitsy/plugin` folder: 
-  - https://repo1.maven.org/maven2/com/lambdazen/bitsy/bitsy/3.5.1/bitsy-3.5.1.jar
-  - https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.10.3/jackson-core-2.10.3.jar
-  - https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.10.3/jackson-annotations-2.10.3.jar
-  - https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.10.3/jackson-databind-2.10.3.jar
+  - https://repo1.maven.org/maven2/com/lambdazen/bitsy/bitsy/3.6.2/bitsy-3.6.2.jar
+  - https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.13.1/jackson-core-2.13.1.jar
+  - https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.13.1/jackson-annotations-2.13.1.jar
+  - https://repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.13.1/jackson-databind-2.13.1.jar
   - https://repo1.maven.org/maven2/com/nesscomputing/components/ness-core/1.9.1/ness-core-1.9.1.jar [DEPRECATED after version 3.4.1]
 - Launch the Gremlin Console and run these commands: 
   ```
